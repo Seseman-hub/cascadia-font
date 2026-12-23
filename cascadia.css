@@ -1,0 +1,7 @@
+@font-face {
+  font-family: "Cascadia Code";
+  src: url("https://github.com/Seseman-hub/cascadia-font/raw/refs/heads/main/CascadiaCode.ttf") format("truetype");
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+}
